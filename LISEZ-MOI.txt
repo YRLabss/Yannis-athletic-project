@@ -1,0 +1,11 @@
+YANIS — ATHLETIC PROJECT / V1
+
+Application web autonome, sans compte, sans serveur de données.
+1. Décompresser l'archive.
+2. Héberger les fichiers index.html, manifest.webmanifest, sw.js et les deux icônes ensemble sur un hébergement statique HTTPS (par exemple Vercel ou Netlify).
+3. Ouvrir l'adresse HTTPS sur le téléphone. Sur Android/Chrome : menu ⋮, Installer l'application ou Ajouter à l'écran d'accueil. Sur iPhone/Safari : Partager, Sur l'écran d'accueil. Les libellés peuvent varier.
+4. Ouvrir l'application une première fois en ligne pour mettre les fichiers en cache. Elle pourra ensuite fonctionner hors ligne si le navigateur conserve les fichiers.
+
+Pour un aperçu local, ouvrir index.html dans un navigateur. L'installation PWA et le cache hors ligne nécessitent HTTPS ou localhost.
+Les données sont sauvegardées dans le stockage local du navigateur, sans synchronisation. Exporter régulièrement un fichier JSON depuis Progression. Les photos sont incluses dans l'export : conserver ce fichier en lieu sûr. Un changement d'adresse ou de navigateur nécessite une importation de la sauvegarde. Les données sont susceptibles d'être supprimées par le navigateur.
+Les objectifs alimentaires sont provisoires, à ajuster selon l'âge, l'activité et l'évolution. Les 30 jours ne garantissent pas une transformation corporelle.
